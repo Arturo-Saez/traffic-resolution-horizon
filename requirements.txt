@@ -1,0 +1,10 @@
+# Para CPU: pip install torch>=2.0
+# Para CUDA 12.8 (RTX 40xx/50xx): pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.0
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+scipy>=1.10
+matplotlib>=3.7
+holidays>=0.40
+optuna>=4.0

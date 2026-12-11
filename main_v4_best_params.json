@@ -1,0 +1,192 @@
+{
+  "1min_lane1": {
+    "hidden": 96,
+    "n_layers": 3,
+    "dropout": 0.25,
+    "lr": 0.0002705780755955132,
+    "batch_size": 256,
+    "bidirectional": true,
+    "_best_val_loss": 0.062043249038342504,
+    "_best_trial": 0,
+    "_n_complete": 7,
+    "_n_pruned": 13,
+    "_objective": "min over epochs of masked mean Huber loss (validation, robust-scaled targets, all horizons x {intensity, speed}; speed masked when no vehicles)",
+    "_caps": {
+      "tr": 100000,
+      "va": 30000
+    },
+    "_epochs": 25,
+    "_patience": 5
+  },
+  "1min_lane2": {
+    "hidden": 96,
+    "n_layers": 2,
+    "dropout": 0.1,
+    "lr": 0.00022426340546646885,
+    "batch_size": 128,
+    "bidirectional": true,
+    "_best_val_loss": 0.06240930651732096,
+    "_best_trial": 4,
+    "_n_complete": 5,
+    "_n_pruned": 15,
+    "_objective": "min over epochs of masked mean Huber loss (validation, robust-scaled targets, all horizons x {intensity, speed}; speed masked when no vehicles)",
+    "_caps": {
+      "tr": 100000,
+      "va": 30000
+    },
+    "_epochs": 25,
+    "_patience": 5
+  },
+  "5min_lane1": {
+    "hidden": 128,
+    "n_layers": 1,
+    "dropout": 0.30000000000000004,
+    "lr": 0.00017633122397234995,
+    "batch_size": 512,
+    "bidirectional": true,
+    "_best_val_loss": 0.03684912043579146,
+    "_best_trial": 3,
+    "_n_complete": 5,
+    "_n_pruned": 15,
+    "_objective": "min over epochs of masked mean Huber loss (validation, robust-scaled targets, all horizons x {intensity, speed}; speed masked when no vehicles)",
+    "_caps": {
+      "tr": 100000,
+      "va": 30000
+    },
+    "_epochs": 25,
+    "_patience": 5
+  },
+  "5min_lane2": {
+    "hidden": 320,
+    "n_layers": 1,
+    "dropout": 0.5,
+    "lr": 0.0004371587213406213,
+    "batch_size": 512,
+    "bidirectional": true,
+    "_best_val_loss": 0.0253140991654355,
+    "_best_trial": 5,
+    "_n_complete": 11,
+    "_n_pruned": 9,
+    "_objective": "min over epochs of masked mean Huber loss (validation, robust-scaled targets, all horizons x {intensity, speed}; speed masked when no vehicles)",
+    "_caps": {
+      "tr": 100000,
+      "va": 30000
+    },
+    "_epochs": 25,
+    "_patience": 5
+  },
+  "15min_lane1": {
+    "hidden": 192,
+    "n_layers": 2,
+    "dropout": 0.25,
+    "lr": 0.00010271270870645134,
+    "batch_size": 128,
+    "bidirectional": true,
+    "_best_val_loss": 0.025916429968349152,
+    "_best_trial": 13,
+    "_n_complete": 10,
+    "_n_pruned": 10,
+    "_objective": "min over epochs of masked mean Huber loss (validation, robust-scaled targets, all horizons x {intensity, speed}; speed masked when no vehicles)",
+    "_caps": {
+      "tr": 100000,
+      "va": 30000
+    },
+    "_epochs": 25,
+    "_patience": 5
+  },
+  "15min_lane2": {
+    "hidden": 320,
+    "n_layers": 1,
+    "dropout": 0.15000000000000002,
+    "lr": 0.00036612869617898167,
+    "batch_size": 128,
+    "bidirectional": true,
+    "_best_val_loss": 0.01703812358284064,
+    "_best_trial": 17,
+    "_n_complete": 11,
+    "_n_pruned": 9,
+    "_objective": "min over epochs of masked mean Huber loss (validation, robust-scaled targets, all horizons x {intensity, speed}; speed masked when no vehicles)",
+    "_caps": {
+      "tr": 100000,
+      "va": 30000
+    },
+    "_epochs": 25,
+    "_patience": 5
+  },
+  "30min_lane1": {
+    "hidden": 320,
+    "n_layers": 3,
+    "dropout": 0.4,
+    "lr": 0.0002739942385669315,
+    "batch_size": 128,
+    "bidirectional": true,
+    "_best_val_loss": 0.019600143412741192,
+    "_best_trial": 3,
+    "_n_complete": 5,
+    "_n_pruned": 15,
+    "_objective": "min over epochs of masked mean Huber loss (validation, robust-scaled targets, all horizons x {intensity, speed}; speed masked when no vehicles)",
+    "_caps": {
+      "tr": 100000,
+      "va": 30000
+    },
+    "_epochs": 25,
+    "_patience": 5
+  },
+  "30min_lane2": {
+    "hidden": 128,
+    "n_layers": 2,
+    "dropout": 0.2,
+    "lr": 0.0023444845131411697,
+    "batch_size": 128,
+    "bidirectional": true,
+    "_best_val_loss": 0.014663123423267964,
+    "_best_trial": 2,
+    "_n_complete": 6,
+    "_n_pruned": 14,
+    "_objective": "min over epochs of masked mean Huber loss (validation, robust-scaled targets, all horizons x {intensity, speed}; speed masked when no vehicles)",
+    "_caps": {
+      "tr": 100000,
+      "va": 30000
+    },
+    "_epochs": 25,
+    "_patience": 5
+  },
+  "60min_lane1": {
+    "hidden": 96,
+    "n_layers": 2,
+    "dropout": 0.4,
+    "lr": 0.0008279987376983061,
+    "batch_size": 256,
+    "bidirectional": true,
+    "_best_val_loss": 0.015171094536188813,
+    "_best_trial": 6,
+    "_n_complete": 7,
+    "_n_pruned": 13,
+    "_objective": "min over epochs of masked mean Huber loss (validation, robust-scaled targets, all horizons x {intensity, speed}; speed masked when no vehicles)",
+    "_caps": {
+      "tr": 100000,
+      "va": 30000
+    },
+    "_epochs": 25,
+    "_patience": 5
+  },
+  "60min_lane2": {
+    "hidden": 96,
+    "n_layers": 2,
+    "dropout": 0.15000000000000002,
+    "lr": 0.0026869197303740684,
+    "batch_size": 512,
+    "bidirectional": true,
+    "_best_val_loss": 0.01269286518430524,
+    "_best_trial": 1,
+    "_n_complete": 6,
+    "_n_pruned": 14,
+    "_objective": "min over epochs of masked mean Huber loss (validation, robust-scaled targets, all horizons x {intensity, speed}; speed masked when no vehicles)",
+    "_caps": {
+      "tr": 100000,
+      "va": 30000
+    },
+    "_epochs": 25,
+    "_patience": 5
+  }
+}
