@@ -6,7 +6,7 @@ This repository contains the code for the paper:
 
 > *Temporal Resolution and Forecast Horizon in Traffic Forecasting: A Controlled Empirical Study on Dutch Motorway Loop Detector Data* (ICAART).
 
-The follow-up work on whole motorway corridors is in a separate repository: [ndw-corridor-forecasting](https://github.com/TU_USUARIO/ndw-corridor-forecasting).
+<!--The follow-up work on whole motorway corridors is in a separate repository: [ndw-corridor-forecasting](https://github.com/TU_USUARIO/ndw-corridor-forecasting).-->
 
 ## Data
 
