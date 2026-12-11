@@ -83,14 +83,14 @@ python make_main_tex.py
 | `data_accounting_v4.py`, `make_figs_v4.py`, `make_main_tex.py`, `make_cpt_tex.py` | Data accounting, figures, LaTeX tables and macros |
 | `main_v4_best_params.json`, `cpt_v4_best_params.json` | Tuned hyperparameters |
 
-## Citation
-
+<!-- ## Citation -->
 <!-- TODO: add the BibTeX entry of the ICAART paper. -->
 
 ## License
+MIT. Use it freely, adapt it to your workflow, and contribute back when you can.
+NDW data are subject to NDW's own terms of use.
 
 <!-- TODO: choose a licence for the code (e.g. MIT). NDW data are subject to NDW's own terms of use. -->
 
-## Contact
-
+<!-- ## Contact -->
 <!-- TODO: name, affiliation and e-mail. -->
